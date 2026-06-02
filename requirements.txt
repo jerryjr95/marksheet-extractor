@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+paddleocr
+paddlepaddle
+paddlex
+opencv-contrib-python
+python-multipart
+python-jose
+passlib
+pdf2image
+Pillow
+pydantic
+requests
+PyMuPDF
+python-dotenv
+pytest
